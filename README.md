@@ -1,7 +1,7 @@
 # Penawaran Pembuatan Website
 
-- **Lihat Langsung (Tanpa Download PDF):** https://sukmalistyoo.github.io/penawaran-website/
-- **Unduh PDF A4 (2 Halaman):** [Penawaran-Pembuatan-Website.pdf](./Penawaran-Pembuatan-Website.pdf)
+- **Preview:** https://sukmalistyoo.github.io/penawaran-website/
+- **PDF:** [Penawaran-Pembuatan-Website.pdf](./Penawaran-Pembuatan-Website.pdf)
 
 ---
 
@@ -14,3 +14,9 @@
 | **Paket Custom** | Laravel Full Custom | Rp 4.500.000 – Rp 8.000.000+ | 20 – 30 hari kerja |
 
 > *Catatan: Harga paket, biaya perpanjangan domain, dan biaya sewa server/hosting dapat berubah sewaktu-waktu apabila penyedia hosting/domain melakukan penyesuaian tarif.*
+
+---
+
+## Kontak
+- **WhatsApp:** +628212344460 / +6282227410979
+- **Email:** sukmalistyo@gmail.com
