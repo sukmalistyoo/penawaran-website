@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Penawaran Jasa Pembuatan Website — 3 Paket (CMS & Custom Laravel)</title>
+  <title>Surat Penawaran Pembuatan Website</title>
   <style>
     @page {
       size: A4 portrait;
-      margin: 10mm 13mm;
+      margin: 12mm 17mm 12mm 17mm;
     }
 
     * {
@@ -17,11 +17,11 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
-      color: #0f172a;
+      font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      color: #1f2937;
       background: #ffffff;
-      font-size: 9.6pt;
-      line-height: 1.48;
+      font-size: 9pt;
+      line-height: 1.44;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
@@ -31,565 +31,319 @@
       break-before: page;
     }
 
-    /* Header Banner */
-    .doc-header {
+    /* Clean Letterhead */
+    .letterhead {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      padding: 18px 22px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #16324f 0%, #087b74 100%);
-      color: #ffffff;
-      margin-bottom: 14px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1.5px solid #1e3a5f;
     }
 
-    .doc-eyebrow {
-      font-size: 7.5pt;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #99f6e4;
-      margin-bottom: 4px;
+    .letterhead-title {
+      font-size: 15pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      letter-spacing: -0.01em;
     }
 
-    .doc-title {
-      font-size: 18pt;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
+    .letterhead-sub {
+      font-size: 8.8pt;
+      color: #4b5563;
+      margin-top: 2px;
     }
 
-    .doc-subtitle {
-      font-size: 9pt;
-      color: #e2f5f2;
-      margin-top: 4px;
-    }
-
-    .doc-meta {
+    .letterhead-meta {
       text-align: right;
-      font-size: 8.2pt;
-      color: #d7f3ef;
-      line-height: 1.5;
-    }
-
-    .doc-meta strong {
-      color: #ffffff;
-      display: block;
-      font-size: 9.2pt;
-    }
-
-    /* Section Headings */
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 11pt;
-      font-weight: 800;
-      color: #16324f;
-      margin: 11px 0 7px;
-      padding-bottom: 4px;
-      border-bottom: 2px solid #e2ecea;
-    }
-
-    .section-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 6px;
-      background: #087b74;
-      color: #ffffff;
       font-size: 8.5pt;
-      font-weight: 800;
+      color: #4b5563;
+      line-height: 1.45;
     }
 
-    /* 3-Column Package Grid */
-    .pkg-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 11px;
-      margin-bottom: 12px;
+    p {
+      margin-bottom: 9px;
+      color: #1f2937;
     }
 
-    .pkg-card {
-      border: 1.2px solid #d5e2df;
-      border-radius: 12px;
-      padding: 13px 13px 12px;
-      background: #fafdfc;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .pkg-card.is-featured {
-      border: 1.8px solid #087b74;
-      background: #f2faf8;
-    }
-
-    .pkg-tag {
-      display: inline-block;
-      font-size: 7.2pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: #e2eeec;
-      color: #16324f;
-      margin-bottom: 6px;
-    }
-
-    .pkg-card.is-featured .pkg-tag {
-      background: #087b74;
-      color: #ffffff;
-    }
-
-    .pkg-name {
-      font-size: 11.5pt;
-      font-weight: 800;
-      color: #16324f;
-      line-height: 1.2;
-    }
-
-    .pkg-tech {
-      font-size: 8pt;
+    h2 {
+      font-size: 10.6pt;
       font-weight: 700;
-      color: #087b74;
-      margin-top: 2px;
-      margin-bottom: 8px;
+      color: #1e3a5f;
+      margin: 14px 0 6px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid #d1d5db;
+      break-after: avoid;
+      page-break-after: avoid;
     }
 
-    .pkg-price {
-      font-size: 12.2pt;
-      font-weight: 800;
-      color: #0f172a;
-      padding: 7px 9px;
-      border-radius: 8px;
-      background: #ffffff;
-      border: 1px solid #dde7e5;
-      margin-bottom: 6px;
+    tr, .note, .two-col, .sign-block {
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
-    .pkg-price small {
-      display: block;
-      font-size: 7.5pt;
-      font-weight: 600;
-      color: #64748b;
-      margin-top: 2px;
-    }
-
-    .pkg-eta {
-      font-size: 8pt;
+    h3 {
+      font-size: 9.8pt;
       font-weight: 700;
-      color: #334155;
-      margin-bottom: 8px;
+      color: #111827;
+      margin: 10px 0 3px;
     }
 
-    .pkg-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 4.5px;
-      font-size: 8.2pt;
-      color: #334155;
-    }
-
-    .pkg-list li {
-      padding-left: 13px;
-      position: relative;
-    }
-
-    .pkg-list li::before {
-      content: '✓';
-      position: absolute;
-      left: 0;
-      top: 0;
-      color: #087b74;
-      font-weight: 800;
-    }
-
-    /* Comparison Box */
-    .compare-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
-
-    .compare-box {
-      border: 1px solid #dbe5e3;
-      border-radius: 10px;
-      padding: 10px 12px;
-      background: #ffffff;
-    }
-
-    .compare-box h4 {
-      font-size: 9.2pt;
-      font-weight: 800;
-      color: #16324f;
-      margin-bottom: 4px;
-    }
-
-    .compare-box p {
-      font-size: 8.3pt;
-      color: #334155;
-      line-height: 1.5;
-    }
-
-    /* Notice / Price Disclaimer Box */
-    .notice-box {
-      border: 1.2px solid #f59e0b;
-      background: #fffbeb;
-      border-radius: 10px;
-      padding: 9px 12px;
-      font-size: 8.3pt;
-      color: #78350f;
-      line-height: 1.5;
-      margin: 10px 0;
-    }
-
-    .notice-box strong {
-      color: #92400e;
-    }
-
-    /* Tables */
+    /* Clean Business Tables */
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 6px 0 12px;
-      font-size: 8.4pt;
+      margin: 8px 0 12px;
+      font-size: 9pt;
     }
 
     th {
-      background: #16324f;
-      color: #ffffff;
+      background: #f3f6f9;
+      color: #1e3a5f;
+      font-weight: 700;
       text-align: left;
       padding: 7px 9px;
-      font-weight: 700;
-      font-size: 8pt;
+      border-top: 1.5px solid #1e3a5f;
+      border-bottom: 1px solid #9ca3af;
     }
 
     td {
       padding: 7px 9px;
-      border-bottom: 1px solid #e2e8f0;
-      color: #1e293b;
+      border-bottom: 1px solid #e5e7eb;
       vertical-align: top;
+      color: #1f2937;
     }
 
-    tr:nth-child(even) td {
-      background: #f8fbfa;
+    .price-cell {
+      white-space: nowrap;
+      font-weight: 700;
+      color: #111827;
     }
 
-    /* Add-ons */
-    .addon-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 12px;
+    ul, ol {
+      margin: 3px 0 8px 18px;
     }
 
-    .addon-item {
-      border: 1px solid #dce7e5;
-      border-radius: 9px;
-      padding: 9px 11px;
-      background: #ffffff;
-    }
-
-    .addon-item strong {
-      display: block;
-      font-size: 8.8pt;
-      color: #16324f;
-      margin-bottom: 2px;
-    }
-
-    .addon-price {
-      display: inline-block;
-      font-size: 8pt;
-      font-weight: 800;
-      color: #087b74;
+    li {
       margin-bottom: 3px;
     }
 
-    .addon-item p {
-      font-size: 8pt;
-      color: #475569;
-      line-height: 1.45;
+    .note {
+      font-size: 8.8pt;
+      color: #374151;
+      padding: 8px 11px;
+      border-left: 3px solid #1e3a5f;
+      background: #f8fafc;
+      margin: 10px 0 12px;
     }
 
-    /* Timeline & Terms */
-    .steps-row {
+    .two-col {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
-      margin-bottom: 12px;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 6px 0 10px;
     }
 
-    .step-card {
-      border: 1px solid #dce7e5;
-      border-radius: 9px;
-      padding: 9px 10px;
-      background: #f8fbfa;
-    }
-
-    .step-badge {
-      display: inline-block;
-      font-size: 7.4pt;
-      font-weight: 800;
-      color: #ffffff;
-      background: #087b74;
-      padding: 2px 7px;
-      border-radius: 999px;
-      margin-bottom: 5px;
-    }
-
-    .step-card strong {
-      display: block;
-      font-size: 8.5pt;
-      color: #16324f;
-      margin-bottom: 2px;
-    }
-
-    .step-card p {
-      font-size: 7.8pt;
-      color: #475569;
-      line-height: 1.4;
-    }
-
-    .terms-list {
-      margin-left: 16px;
-      font-size: 8.4pt;
-      color: #334155;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .doc-footer {
-      margin-top: 10px;
-      padding-top: 8px;
-      border-top: 1px solid #cbd5e1;
+    .sign-block {
+      margin-top: 14px;
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      font-size: 7.8pt;
-      color: #64748b;
+      align-items: flex-end;
+      font-size: 9pt;
     }
 
-    .doc-footer strong {
-      color: #16324f;
+    .sign-right {
+      text-align: left;
+      min-width: 190px;
+    }
+
+    .sign-space {
+      height: 36px;
+    }
+
+    .sign-line {
+      border-top: 1px solid #6b7280;
+      padding-top: 4px;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .muted {
+      color: #4b5563;
+      font-size: 8.5pt;
     }
   </style>
 </head>
 <body>
   <!-- HALAMAN 1 -->
-  <header class="doc-header">
+  <div class="letterhead">
     <div>
-      <div class="doc-eyebrow">Proposal &amp; Penawaran Resmi</div>
-      <h1 class="doc-title">Jasa Pembuatan Website Profesional</h1>
-      <p class="doc-subtitle">Pilihan Paket Berbasis CMS (WordPress / Joomla) hingga Full Custom Laravel</p>
+      <div class="letterhead-title">PENAWARAN PEMBUATAN WEBSITE</div>
+      <div class="letterhead-sub">Layanan Pembuatan Website Usaha, Lembaga &amp; Instansi</div>
     </div>
-    <div class="doc-meta">
-      <strong>Estimasi Pengerjaan</strong>
-      7 – 30 Hari Kerja<br />
-      Terima Beres · Tahun Pertama
+    <div class="letterhead-meta">
+      Perihal: Penawaran Harga &amp; Paket Website<br />
+      Estimasi Pengerjaan: 7 – 30 Hari Kerja
     </div>
-  </header>
-
-  <h2 class="section-title"><span class="section-num">1</span> Pilihan 3 Paket Pembuatan Website</h2>
-
-  <div class="pkg-grid">
-    <!-- Paket 1 -->
-    <article class="pkg-card">
-      <div>
-        <span class="pkg-tag">Paket Hemat</span>
-        <div class="pkg-name">CMS Template</div>
-        <div class="pkg-tech">WordPress / Joomla · Theme Template</div>
-        <div class="pkg-price">
-          Rp 1.800.000 – 2.500.000
-          <small>Terima beres tahun pertama</small>
-        </div>
-        <div class="pkg-eta">Estimasi: 7 – 10 hari kerja</div>
-        <ul class="pkg-list">
-          <li>Pilih desain dari katalog <em>theme template</em> siap pakai (ganti logo, warna, foto &amp; teks)</li>
-          <li>Hingga 5 halaman standar (Beranda, Profil, Layanan, Galeri, Kontak)</li>
-          <li>Responsif nyaman di HP, tablet &amp; komputer</li>
-          <li>Dashboard admin bawaan WordPress / Joomla</li>
-          <li>Tombol chat WhatsApp &amp; integrasi Google Maps</li>
-          <li>Optimasi SEO dasar &amp; sertifikat SSL (HTTPS)</li>
-          <li>Gratis Domain (<code>.com</code> / <code>.id</code>) + Cloud Hosting 1 tahun</li>
-          <li>Gratis revisi minor maksimal 2×</li>
-        </ul>
-      </div>
-    </article>
-
-    <!-- Paket 2 -->
-    <article class="pkg-card is-featured">
-      <div>
-        <span class="pkg-tag">Paling Populer</span>
-        <div class="pkg-name">Paket Bisnis</div>
-        <div class="pkg-tech">CMS Pro / Laravel · Semi-Custom</div>
-        <div class="pkg-price">
-          Rp 3.000.000 – 4.000.000
-          <small>Terima beres tahun pertama</small>
-        </div>
-        <div class="pkg-eta">Estimasi: 12 – 18 hari kerja</div>
-        <ul class="pkg-list">
-          <li>Tata letak &amp; gaya visual disesuaikan identitas usaha/instansi</li>
-          <li>Hingga 8 halaman + modul dinamis (Berita, Artikel, Katalog Produk/UMKM)</li>
-          <li>Panel admin lebih bersih &amp; mudah dipakai staf</li>
-          <li>Formulir kontak / pemesanan interaktif (ke WA / Email / Dashboard)</li>
-          <li>Mode Terang &amp; Gelap (<em>Light &amp; Dark Mode</em>)</li>
-          <li>1 Email resmi bisnis (<code>admin@domain.com</code>)</li>
-          <li>Gratis Domain + Cloud Server + SSL + Backup mingguan (1 tahun)</li>
-          <li>Gratis revisi desain maksimal 3× + panduan admin</li>
-        </ul>
-      </div>
-    </article>
-
-    <!-- Paket 3 -->
-    <article class="pkg-card">
-      <div>
-        <span class="pkg-tag">Skala Profesional</span>
-        <div class="pkg-name">Custom Pro Laravel</div>
-        <div class="pkg-tech">Full Custom Laravel · Theme Custom</div>
-        <div class="pkg-price">
-          Rp 4.500.000 – 8.000.000+
-          <small>Menyesuaikan kompleksitas modul</small>
-        </div>
-        <div class="pkg-eta">Estimasi: 20 – 30 hari kerja</div>
-        <ul class="pkg-list">
-          <li><strong>100% desain &amp; tema eksklusif</strong> dibangun dari nol (tidak pasaran)</li>
-          <li>Arsitektur <strong>Laravel Custom</strong> cepat, ringan &amp; keamanan lebih tinggi</li>
-          <li>Jumlah halaman &amp; alur kerja fleksibel sesuai SOP klien</li>
-          <li>Login multi-user &amp; pengaturan hak akses (<em>Role &amp; Permission</em>)</li>
-          <li>Fitur khusus: laporan/cetak PDF, integrasi API, peta, atau transaksi</li>
-          <li>Mudah dikembangkan jangka panjang tanpa batas <em>plugin</em></li>
-          <li>Gratis Domain + Cloud VPS + SSL + Backup otomatis (1 tahun)</li>
-          <li>Revisi bertahap (<em>mockup</em> → <em>staging</em> → final)</li>
-        </ul>
-      </div>
-    </article>
   </div>
 
-  <h2 class="section-title"><span class="section-num">2</span> Perbedaan Website CMS vs Custom Laravel</h2>
-  <div class="compare-grid">
-    <div class="compare-box">
-      <h4>CMS Template (WordPress / Joomla)</h4>
-      <p>
-        Cocok untuk kebutuhan cepat (7–10 hari) dan anggaran hemat seperti <em>company profile</em>, blog, atau katalog standar. Struktur tampilan mengikuti kerangka <em>template</em> yang tersedia dan membutuhkan pembaruan <em>plugin/core</em> secara rutin untuk menjaga keamanan.
+  <p>Dengan hormat,</p>
+  <p>
+    Bersama ini kami sampaikan penawaran jasa pembuatan website yang dapat disesuaikan dengan kebutuhan
+    dan anggaran Bapak/Ibu. Kami menyediakan 3 pilihan paket, mulai dari paket hemat berbasis template hingga
+    website khusus yang dibuat dari awal sesuai kebutuhan usaha atau instansi.
+  </p>
+
+  <h2>1. Pilihan Paket Pembuatan Website (Tahun Pertama)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 21%;">Paket</th>
+        <th style="width: 21%;">Estimasi Harga</th>
+        <th style="width: 14%;">Waktu Kerja</th>
+        <th>Rincian yang Didapat</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <strong>Paket Hemat</strong><br />
+          <span class="muted">WordPress / Joomla<br />(Pakai Template)</span>
+        </td>
+        <td class="price-cell">Rp 1.800.000 –<br />Rp 2.500.000</td>
+        <td>7 – 10<br />hari kerja</td>
+        <td>
+          Tampilan menggunakan template siap pakai (logo, warna, foto, dan tulisan disesuaikan).
+          Maksimal 5 halaman utama (Beranda, Profil, Layanan/Produk, Galeri, Kontak), rapi di HP dan komputer,
+          tombol WhatsApp, peta lokasi, keamanan HTTPS, gratis domain (<code>.com</code> / <code>.id</code>) dan
+          server 1 tahun. Revisi ringan maksimal 2 kali.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <strong>Paket Bisnis</strong><br />
+          <span class="muted">CMS / Laravel<br />(Semi-Custom)</span>
+        </td>
+        <td class="price-cell">Rp 3.000.000 –<br />Rp 4.000.000</td>
+        <td>12 – 18<br />hari kerja</td>
+        <td>
+          Tampilan disesuaikan dengan karakter usaha/instansi. Maksimal 8 halaman, dilengkapi halaman admin
+          untuk memperbarui berita, galeri, atau katalog produk sendiri, formulir kontak/pemesanan,
+          1 email resmi dengan nama domain, backup rutin mingguan, gratis domain dan server cloud 1 tahun.
+          Revisi desain maksimal 3 kali beserta panduan singkat untuk admin.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <strong>Paket Custom</strong><br />
+          <span class="muted">Laravel Full Custom<br />(Tema &amp; Fitur Khusus)</span>
+        </td>
+        <td class="price-cell">Rp 4.500.000 –<br />Rp 8.000.000+</td>
+        <td>20 – 30<br />hari kerja</td>
+        <td>
+          Dibuat khusus dari awal tanpa terikat template. Desain eksklusif, ringan, lebih aman, dan bisa
+          disesuaikan dengan alur kerja kantor/usaha (misalnya login bertingkat untuk staf, cetak dokumen PDF,
+          pencatatan data, laporan, atau kebutuhan khusus lainnya). Sudah termasuk domain, server cloud,
+          keamanan HTTPS, dan backup otomatis untuk 1 tahun pertama.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Perbedaan Singkat Paket Template (CMS) dan Custom (Laravel)</h2>
+  <div class="two-col">
+    <div>
+      <h3>Berbasis Template (WordPress / Joomla)</h3>
+      <p style="margin-bottom: 0;">
+        Pilihan paling hemat dan cepat selesai. Cocok untuk website profil usaha, berita, atau katalog sederhana.
+        Bentuk tampilan mengikuti pola template yang dipilih, dan sistemnya perlu diperbarui secara berkala agar tetap aman.
       </p>
     </div>
-    <div class="compare-box">
-      <h4>Full Custom (Laravel + Theme Custom)</h4>
-      <p>
-        Dibangun khusus sesuai alur kerja usaha atau instansi. Performa jauh lebih cepat, minim risiko celah <em>plugin</em>, tampilan eksklusif, dan sangat fleksibel bila suatu saat ingin ditambah modul internal (surat, laporan, database khusus, atau aplikasi Android).
+    <div>
+      <h3>Berbasis Custom (Laravel)</h3>
+      <p style="margin-bottom: 0;">
+        Cocok jika menginginkan tampilan yang benar-benar khas, akses lebih cepat, dan ke depan ingin menambah
+        fitur khusus sesuai cara kerja tim sendiri. Lebih tahan lama karena tidak bergantung pada banyak tambahan pihak ketiga.
       </p>
     </div>
   </div>
 
-  <div class="notice-box">
-    <strong>Penting — Ketentuan Penyesuaian Harga:</strong>
-    Seluruh harga paket, biaya perpanjangan domain, serta biaya sewa cloud hosting/VPS di atas bersifat estimasi dan <strong>dapat berubah sewaktu-waktu</strong> apabila penyedia layanan hosting/server cloud atau <em>registrar</em> domain melakukan pembaruan tarif, perubahan kurs, atau penyesuaian pajak yang berlaku.
+  <div class="note">
+    <strong>Catatan Harga:</strong> Seluruh harga paket, biaya perpanjangan domain, dan biaya sewa server/hosting
+    dalam penawaran ini merupakan estimasi dan <strong>dapat berubah sewaktu-waktu</strong> apabila penyedia hosting,
+    server cloud, atau penyedia domain melakukan penyesuaian tarif.
   </div>
 
-  <!-- HALAMAN 2 -->
-  <div class="page-break"></div>
-
-  <h2 class="section-title"><span class="section-num">3</span> Biaya Perpanjangan Domain, Server &amp; Maintenance (Tahun ke-2+)</h2>
-  <p style="font-size: 8.4pt; color: #475569; margin-bottom: 6px;">
-    Tahun pertama sudah <strong>termasuk gratis</strong> domain, cloud server, dan SSL. Mulai tahun ke-2, klien dapat memilih paket perpanjangan berikut:
+  <h2>3. Biaya Perpanjangan &amp; Perawatan (Tahun ke-2 dan Seterusnya)</h2>
+  <p>
+    Pada tahun pertama, biaya domain dan server sudah termasuk di dalam paket di atas. Mulai tahun kedua,
+    Bapak/Ibu dapat memilih salah satu opsi perpanjangan berikut:
   </p>
 
   <table>
     <thead>
       <tr>
-        <th style="width: 24%;">Pilihan Perpanjangan</th>
-        <th style="width: 19%;">Paket Hemat (CMS)</th>
-        <th style="width: 22%;">Paket Bisnis / Custom Laravel</th>
-        <th>Cakupan Layanan</th>
+        <th style="width: 24%;">Pilihan Tahunan</th>
+        <th style="width: 20%;">Paket Hemat (CMS)</th>
+        <th style="width: 23%;">Paket Bisnis / Custom</th>
+        <th>Keterangan</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong>Sewa Dasar (Tahunan)</strong></td>
-        <td><strong>Rp 750.000 / thn</strong></td>
-        <td><strong>Rp 950.000 – 1.200.000 / thn</strong></td>
-        <td>Perpanjangan Domain (<code>.com</code>/<code>.id</code>) + Cloud Server/VPS + SSL (HTTPS) + <em>Backup</em> otomatis berkala.</td>
+        <td><strong>Perpanjangan Dasar</strong></td>
+        <td class="price-cell">Rp 750.000 / thn</td>
+        <td class="price-cell">Rp 950.000 –<br />Rp 1.200.000 / thn</td>
+        <td>Perpanjangan nama domain (<code>.com</code> / <code>.id</code>), sewa server cloud, keamanan HTTPS, dan backup data rutin.</td>
       </tr>
       <tr>
-        <td><strong>Sewa + Maintenance Penuh</strong><br /><span style="color:#087b74;font-weight:700;font-size:7.6pt;">(Rekomendasi)</span></td>
-        <td><strong>Rp 1.250.000 / thn</strong></td>
-        <td><strong>Rp 1.500.000 – 2.000.000 / thn</strong></td>
-        <td>Semua fitur Sewa Dasar + monitoring <em>uptime</em> 24/7 + update keamanan/plugin berkala + perbaikan <em>error/bug</em> + bantu update konten minor (maks. 4×/tahun).</td>
+        <td><strong>Perpanjangan + Perawatan Rutin</strong></td>
+        <td class="price-cell">Rp 1.250.000 / thn</td>
+        <td class="price-cell">Rp 1.500.000 –<br />Rp 2.000.000 / thn</td>
+        <td>Semua layanan Perpanjangan Dasar, ditambah pemantauan agar website selalu aktif, pembaruan keamanan berkala, perbaikan jika ada kendala teknis, serta bantuan ubah konten ringan hingga 4 kali dalam setahun.</td>
       </tr>
     </tbody>
   </table>
 
-  <div class="notice-box" style="margin-top: 2px;">
-    <strong>Catatan Tarif Perpanjangan:</strong>
-    Biaya perpanjangan domain dan server/hosting tahunan mengikuti tarif resmi penyedia layanan (<em>registrar</em> domain &amp; penyedia cloud hosting/VPS) pada saat jatuh tempo dan <strong>dapat menyesuaikan apabila penyedia melakukan perubahan harga</strong>. Konfirmasi penyesuaian akan diinformasikan maksimal 30 hari sebelum masa perpanjangan berakhir.
-  </div>
+  <p class="muted" style="margin-top: -4px; margin-bottom: 12px;">
+    * Biaya perpanjangan tahunan mengikuti tarif resmi penyedia hosting dan domain pada saat jatuh tempo, dan akan kami informasikan paling lambat 30 hari sebelum masa aktif berakhir.
+  </p>
 
-  <h2 class="section-title"><span class="section-num">4</span> Opsi Kombinasi &amp; Tambahan (<em>Add-On</em>)</h2>
-  <div class="addon-grid">
-    <div class="addon-item">
-      <strong>Input Konten &amp; Penulisan Profil Awal</strong>
-      <span class="addon-price">+ Rp 300.000 – 750.000</span>
-      <p>Membantu penyusunan teks profil, merapikan foto, dan pengisian data produk/artikel awal sebelum <em>launching</em>.</p>
-    </div>
-    <div class="addon-item">
-      <strong>Desain Logo &amp; Ikon / Ilustrasi Custom</strong>
-      <span class="addon-price">+ Rp 350.000 – 750.000</span>
-      <p>Pembuatan logo usaha, ikon 3D/vektor khusus, dan aset visual seragam agar tampilan website lebih berkarakter.</p>
-    </div>
-    <div class="addon-item">
-      <strong>Integrasi Pembayaran Otomatis (QRIS / VA)</strong>
-      <span class="addon-price">+ Rp 1.000.000 – 1.500.000</span>
-      <p>Koneksi ke <em>payment gateway</em> (Midtrans/Xendit/Tripay) untuk konfirmasi pembayaran otomatis.</p>
-    </div>
-    <div class="addon-item">
-      <strong>Opsi Server Lokal (Mini PC di Kantor Klien)</strong>
-      <span class="addon-price">Perangkat Terpisah + Jasa Setup</span>
-      <p>Untuk kebutuhan penyimpanan data lokal (<em>on-premise</em>): pengadaan Mini PC + UPS terpisah, dilengkapi Cloudflare Tunnel, Tailscale &amp; monitoring <em>real-time</em>.</p>
-    </div>
-  </div>
-
-  <h2 class="section-title"><span class="section-num">5</span> Alur Pengerjaan (7 – 30 Hari Kerja)</h2>
-  <div class="steps-row">
-    <div class="step-card">
-      <span class="step-badge">Tahap 1</span>
-      <strong>Konsultasi &amp; DP</strong>
-      <p>Kesepakatan paket, daftar fitur, pengumpulan materi, dan pembayaran DP 50%.</p>
-    </div>
-    <div class="step-card">
-      <span class="step-badge">Tahap 2</span>
-      <strong>Desain &amp; Bangun</strong>
-      <p>Setup domain/server, penyusunan tampilan, serta pengembangan fitur sesuai paket.</p>
-    </div>
-    <div class="step-card">
-      <span class="step-badge">Tahap 3</span>
-      <strong>Uji Coba &amp; Revisi</strong>
-      <p>Pratinjau di tautan <em>staging</em>, pengecekan di HP/laptop, dan revisi sesuai kesepakatan.</p>
-    </div>
-    <div class="step-card">
-      <span class="step-badge">Tahap 4</span>
-      <strong>Launching &amp; Serah Terima</strong>
-      <p>Pelunasan 50%, aktivasi penuh di domain utama, serah terima akun &amp; panduan.</p>
-    </div>
-  </div>
-
-  <h2 class="section-title"><span class="section-num">6</span> Ketentuan Pembayaran &amp; Garansi</h2>
-  <ul class="terms-list">
-    <li><strong>Skema Pembayaran:</strong> DP <strong>50%</strong> sebelum pengerjaan dimulai (untuk registrasi domain, setup server, dan pengembangan awal) dan pelunasan <strong>50%</strong> setelah website selesai diuji coba serta siap <em>launching</em>.</li>
-    <li><strong>Garansi Teknis 30 Hari:</strong> Perbaikan <em>bug</em> atau kendala teknis selama 30 hari pertama setelah <em>launching</em> diberikan gratis.</li>
-    <li><strong>Batas Maintenance vs Fitur Baru:</strong> Layanan <em>maintenance</em> mencakup pemeliharaan server, keamanan, <em>backup</em>, dan perbaikan <em>error</em>. Penambahan modul/halaman baru atau rombak desain di luar kesepakatan awal dihitung terpisah.</li>
-    <li><strong>Materi Klien:</strong> Estimasi 7–30 hari kerja dihitung sejak DP diterima dan seluruh materi awal (logo, foto, teks dasar) diserahkan oleh klien.</li>
+  <h2>4. Layanan Tambahan (Opsional)</h2>
+  <p>Jika dibutuhkan, paket di atas dapat dikombinasikan dengan layanan tambahan berikut:</p>
+  <ul>
+    <li><strong>Bantuan Penyiapan Materi &amp; Input Konten Awal</strong> (Rp 300.000 – Rp 750.000) — membantu merapikan teks profil, foto, dan pengisian data awal.</li>
+    <li><strong>Pembuatan Logo atau Gambar/Ikon Khusus</strong> (Rp 350.000 – Rp 750.000) — jika belum memiliki identitas visual sendiri.</li>
+    <li><strong>Pembayaran Otomatis QRIS / Transfer Virtual Account</strong> (Rp 1.000.000 – Rp 1.500.000) — khusus untuk website jualan atau layanan berbayar.</li>
+    <li><strong>Server Lokal (Mini PC di Kantor Klien)</strong> — bila data wajib disimpan di kantor sendiri. Pembelian perangkat Mini PC dan UPS dilakukan terpisah, sedangkan kami bantu pemasangan, akses online, dan pemantauannya.</li>
   </ul>
 
-  <footer class="doc-footer">
-    <div><strong>Penawaran Jasa Pembuatan Website</strong> · CMS &amp; Custom Laravel</div>
-    <div>Dokumen berlaku sebagai acuan estimasi &amp; dapat disesuaikan sesuai kebutuhan proyek</div>
-  </footer>
+  <h2>5. Alur Pengerjaan &amp; Ketentuan Pembayaran</h2>
+  <ol>
+    <li><strong>Diskusi &amp; Uang Muka (DP 50%):</strong> Menyepakati pilihan paket, daftar halaman/fitur, serta pengiriman materi awal (logo, foto, kontak, dan profil singkat).</li>
+    <li><strong>Proses Pengerjaan:</strong> Kami membeli domain, menyiapkan server, lalu membangun website sesuai paket yang dipilih (estimasi 7 sampai 30 hari kerja sejak DP dan materi lengkap diterima).</li>
+    <li><strong>Uji Coba &amp; Revisi:</strong> Website dapat dicek terlebih dahulu melalui tautan uji coba dari HP maupun komputer sebelum dipublikasikan penuh.</li>
+    <li><strong>Pelunasan (50%) &amp; Penayangan:</strong> Setelah disetujui dan dilunasi, website resmi ditayangkan di domain utama beserta serah terima akun pengelola.</li>
+    <li><strong>Garansi Teknis 30 Hari:</strong> Jika ditemukan kendala teknis atau kesalahan sistem dalam 30 hari pertama setelah tayang, perbaikan dilakukan tanpa biaya tambahan.</li>
+    <li><strong>Batas Perawatan:</strong> Perawatan rutin mencakup menjaga website tetap aktif, aman, dan berjalan normal. Penambahan halaman/fitur baru atau perubahan total desain di luar kesepakatan awal akan dihitung terpisah.</li>
+  </ol>
+
+  <p style="margin-top: 10px;">
+    Demikian penawaran ini kami sampaikan. Apabila ada bagian yang ingin didiskusikan atau disesuaikan
+    dengan kebutuhan Bapak/Ibu, kami dengan senang hati siap membantu. Atas perhatian dan kerja samanya,
+    kami ucapkan terima kasih.
+  </p>
+
+  <div class="sign-block">
+    <div class="muted">
+      Kontak / WhatsApp: ........................................<br />
+      Email / Website: ............................................
+    </div>
+    <div class="sign-right">
+      Hormat kami,
+      <div class="sign-space"></div>
+      <div class="sign-line">Pengembang Website</div>
+    </div>
+  </div>
 </body>
 </html>
