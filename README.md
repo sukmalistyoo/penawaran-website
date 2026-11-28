@@ -27,5 +27,5 @@
 ---
 
 ## Kontak
-- **WhatsApp:** +628212344460 / +6282227410979
 - **Email:** sukmalistyo@gmail.com
+- **WhatsApp:** tercantum pada dokumen [PDF](./Penawaran-Pembuatan-Website.pdf)
