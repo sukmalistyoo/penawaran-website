@@ -261,6 +261,79 @@
       font-size: 12px;
     }
 
+    /* Portfolio Showcase (Web preview only, hidden when printing/PDF) */
+    .portfolio-section {
+      max-width: 820px;
+      margin: 22px auto 0;
+      background: #ffffff;
+      border: 1px solid #dde3ea;
+      border-radius: 6px;
+      padding: 26px 32px 30px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+
+    .portfolio-section h2 {
+      margin-top: 0;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .portfolio-item {
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fafbfc;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .portfolio-item:hover {
+      border-color: #1e3a5f;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .portfolio-item img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .portfolio-caption {
+      padding: 12px 14px;
+    }
+
+    .portfolio-caption strong {
+      display: block;
+      font-size: 14px;
+      color: #1e3a5f;
+      margin-bottom: 3px;
+    }
+
+    .portfolio-caption span {
+      display: block;
+      font-size: 12.5px;
+      color: #4b5563;
+      line-height: 1.48;
+    }
+
+    .portfolio-url {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #1e3a5f;
+    }
+
     @media (max-width: 680px) {
       body {
         padding: 12px 10px 32px;
@@ -272,8 +345,9 @@
       .action-buttons {
         justify-content: flex-end;
       }
-      .sheet {
-        padding: 22px 18px 28px;
+      .sheet,
+      .portfolio-section {
+        padding: 22px 18px 26px;
       }
       .letterhead {
         flex-direction: column;
@@ -282,9 +356,10 @@
       .letterhead-meta {
         text-align: left;
       }
-      .two-col {
+      .two-col,
+      .portfolio-grid {
         grid-template-columns: 1fr;
-        gap: 10px;
+        gap: 12px;
       }
       .sign-block {
         flex-direction: column;
@@ -299,7 +374,8 @@
         font-size: 9pt;
         line-height: 1.44;
       }
-      .action-bar {
+      .action-bar,
+      .portfolio-section {
         display: none;
       }
       .sheet {
@@ -504,5 +580,31 @@
       </div>
     </div>
   </main>
+
+  <section class="portfolio-section" aria-label="Contoh Website yang Sudah Berjalan">
+    <h2>Contoh Website yang Sudah Berjalan</h2>
+    <p class="muted" style="margin-bottom: 0;">
+      Beberapa contoh website dan sistem digital yang telah kami bangun (tampilan dapat dibuka langsung):
+    </p>
+    <div class="portfolio-grid">
+      <a href="https://pemdesgripit.id/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
+        <img src="./assets/portfolio-pemdesgripit.jpg" alt="Tampilan Website Pemerintah Desa Gripit (pemdesgripit.id)" loading="lazy" />
+        <div class="portfolio-caption">
+          <strong>Pemerintah Desa Gripit (DiGripit)</strong>
+          <span>Portal resmi desa &amp; sistem administrasi terpadu (berita, surat warga, kependudukan, APBDes, PBB-P2, dan aplikasi Android).</span>
+          <span class="portfolio-url">pemdesgripit.id →</span>
+        </div>
+      </a>
+
+      <a href="https://nattasfarm.id/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
+        <img src="./assets/portfolio-nattasfarm.jpg" alt="Tampilan Website NattasFarm (nattasfarm.id)" loading="lazy" />
+        <div class="portfolio-caption">
+          <strong>Natta's Farm</strong>
+          <span>Website profil usaha peternakan &amp; sistem manajemen kandang modern (info harga telur harian, kalkulator pakan, tur 3D, dan aplikasi Android).</span>
+          <span class="portfolio-url">nattasfarm.id →</span>
+        </div>
+      </a>
+    </div>
+  </section>
 </body>
 </html>

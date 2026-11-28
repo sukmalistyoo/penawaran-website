@@ -17,6 +17,15 @@
 
 ---
 
+## Contoh Website yang Sudah Berjalan
+
+| Pemerintah Desa Gripit ([pemdesgripit.id](https://pemdesgripit.id/)) | Natta's Farm ([nattasfarm.id](https://nattasfarm.id/)) |
+| :---: | :---: |
+| [![Pemerintah Desa Gripit](./assets/portfolio-pemdesgripit.jpg)](https://pemdesgripit.id/) | [![Natta's Farm](./assets/portfolio-nattasfarm.jpg)](https://nattasfarm.id/) |
+| Portal resmi desa & sistem digital terpadu + Aplikasi Android | Website profil peternakan & sistem manajemen kandang + Aplikasi Android |
+
+---
+
 ## Kontak
 - **WhatsApp:** +628212344460 / +6282227410979
 - **Email:** sukmalistyo@gmail.com
