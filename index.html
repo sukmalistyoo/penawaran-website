@@ -77,6 +77,8 @@
 
     /* Paper Sheet */
     .sheet {
+      position: relative;
+      overflow: hidden;
       max-width: 820px;
       margin: 0 auto;
       background: #ffffff;
@@ -84,6 +86,35 @@
       border-radius: 6px;
       padding: 40px 46px 44px;
       box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .watermark {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .watermark span {
+      font-size: 62px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(30, 58, 95, 0.05);
+      transform: rotate(-38deg);
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    .sheet > *:not(.watermark) {
+      position: relative;
+      z-index: 1;
     }
 
     /* Clean Letterhead */
@@ -298,6 +329,7 @@
   </div>
 
   <main class="sheet">
+    <div class="watermark" aria-hidden="true"><span>SUKMA LISTYO</span></div>
     <div class="letterhead">
       <div>
         <div class="letterhead-title">PENAWARAN PEMBUATAN WEBSITE</div>
